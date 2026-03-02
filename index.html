@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Class 10 Hindi Syllabus | CBSE</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f4f7fb;
+    color: #2c3e50;
+    scroll-behavior: smooth;
+}
+
+header {
+    background: linear-gradient(135deg, #1f3a5f, #2e5a8a);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    animation: fadeDown 1s ease;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+
+header p {
+    margin-top: 10px;
+    opacity: 0.9;
+}
+
+nav {
+    background: white;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    text-decoration: none;
+    color: #1f3a5f;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #2e5a8a;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 50px auto;
+}
+
+.section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transform: translateY(40px);
+    opacity: 0;
+    transition: all 0.8s ease;
+}
+
+.section.visible {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.section h2 {
+    margin-bottom: 15px;
+    color: #1f3a5f;
+    border-bottom: 2px solid #2e5a8a;
+    padding-bottom: 5px;
+}
+
+ul {
+    margin-left: 20px;
+    line-height: 1.8;
+}
+
+footer {
+    background: #1f3a5f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+@keyframes fadeDown {
+    from {opacity: 0; transform: translateY(-30px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@media(max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Class 10 Hindi Syllabus</h1>
+    <p>Based on CBSE & NCERT Curriculum | Academic Session 2025–26</p>
+</header>
+
+<nav>
+    <a href="#reading">Reading</a>
+    <a href="#writing">Writing & Grammar</a>
+    <a href="#literature">Literature</a>
+</nav>
+
+<div class="container">
+
+    <div class="section" id="reading">
+        <h2>Section A: Reading (पठन)</h2>
+        <ul>
+            <li>Unseen Passage (अपठित गद्यांश)</li>
+            <li>Unseen Poem (अपठित पद्यांश)</li>
+            <li>Comprehension Questions</li>
+        </ul>
+    </div>
+
+    <div class="section" id="writing">
+        <h2>Section B: Writing & Grammar (लेखन एवं व्याकरण)</h2>
+        <ul>
+            <li>Formal Letter Writing</li>
+            <li>Notice Writing</li>
+            <li>Advertisement Writing</li>
+            <li>Paragraph Writing</li>
+            <li>Grammar Topics: समास, संधि, मुहावरे, वाक्य भेद, पदबंध</li>
+        </ul>
+    </div>
+
+    <div class="section" id="literature">
+        <h2>Section C: Literature (साहित्य)</h2>
+        <strong>Prose (गद्य):</strong>
+        <ul>
+            <li>बड़े भाई साहब</li>
+            <li>डायरी का एक पन्ना</li>
+            <li>तताँरा-वामीरो कथा</li>
+            <li>अब कहाँ दूसरे के दुख से दुखी होने वाले</li>
+        </ul>
+
+        <br>
+
+        <strong>Poetry (काव्य):</strong>
+        <ul>
+            <li>साखी</li>
+            <li>पद</li>
+            <li>मनुष्यता</li>
+            <li>तोप</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    © 2025 Class 10 Hindi Academic Portal | Designed for Educational Purpose
+</footer>
+
+<script>
+const sections = document.querySelectorAll('.section');
+
+window.addEventListener('scroll', () => {
+    const trigger = window.innerHeight * 0.85;
+
+    sections.forEach(section => {
+        const top = section.getBoundingClientRect().top;
+        if(top < trigger) {
+            section.classList.add('visible');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
